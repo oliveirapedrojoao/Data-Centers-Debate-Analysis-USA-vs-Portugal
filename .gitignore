@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dados brutos e intermédios do pipeline
+work/
+*.zip
+*.tar.gz
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Segredos (chaves de API)
+.env
+*.key

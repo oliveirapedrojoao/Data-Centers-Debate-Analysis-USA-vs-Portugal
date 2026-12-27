@@ -1,0 +1,79 @@
+cff-version: 1.2.0
+message: "Se usar os resultados, os dados ou o código, cite este projeto conforme os metadados abaixo."
+title: "Data centers no parlamento: Congresso dos EUA e Assembleia da República, 1957–2026"
+abstract: >-
+  Análise histórica e política da forma como os data centers entraram nos
+  debates do Congresso dos EUA (desde 1957) e da Assembleia da República
+  (desde 1984). Inclui 1362 intervenções no Congresso, 860 passagens do Diário
+  da Assembleia da República, a codificação das posições de 250 intervenções
+  americanas de 2025–2026 e de 25 intervenções portuguesas de 2021–2026, as 58
+  propostas de lei de 2026 e um site interativo com conclusões, metodologia e
+  forma de citar.
+type: dataset
+version: 1.0.0
+date-released: "2026-12-27"
+authors:
+  - family-names: "Oliveira"
+    given-names: "João Pedro"
+repository-code: "https://github.com/oliveirapedrojoao/Data-Centers-Debate-Analysis-USA-vs-Portugal"
+url: "https://oliveirapedrojoao.github.io/Data-Centers-Debate-Analysis-USA-vs-Portugal/"
+license: MIT
+keywords:
+  - data centers
+  - centros de dados
+  - Congresso dos EUA
+  - U.S. Congress
+  - Congressional Record
+  - Assembleia da República
+  - Diário da Assembleia da República
+  - Portugal
+  - humanidades digitais
+  - digital humanities
+  - análise de discurso
+references:
+  - type: data
+    title: "Congressional Record for the 43rd–114th Congresses: Parsed Speeches and Phrase Counts"
+    authors:
+      - family-names: "Gentzkow"
+        given-names: "Matthew"
+      - family-names: "Shapiro"
+        given-names: "Jesse M."
+      - family-names: "Taddy"
+        given-names: "Matt"
+    year: 2018
+    publisher:
+      name: "Stanford Libraries"
+    url: "https://data.stanford.edu/congress_text"
+    license: ODC-By-1.0
+  - type: data
+    title: "Congressional Record (daily edition)"
+    authors:
+      - name: "U.S. Government Publishing Office"
+    url: "https://www.govinfo.gov/app/collection/crec"
+  - type: database
+    title: "Voteview: Congressional Roll-Call Votes Database"
+    authors:
+      - family-names: "Lewis"
+        given-names: "Jeffrey B."
+      - family-names: "Poole"
+        given-names: "Keith"
+      - family-names: "Rosenthal"
+        given-names: "Howard"
+      - family-names: "Boche"
+        given-names: "Adam"
+      - family-names: "Rudkin"
+        given-names: "Aaron"
+      - family-names: "Sonnet"
+        given-names: "Luke"
+    year: 2026
+    url: "https://voteview.com/"
+  - type: data
+    title: "ParlamentoPT"
+    authors:
+      - name: "PORTULAN CLARIN"
+    url: "https://huggingface.co/datasets/PORTULAN/parlamento-pt"
+  - type: data
+    title: "Democrac_IA: intervenções no plenário da Assembleia da República"
+    authors:
+      - name: "Democrac_IA"
+    url: "https://debates.parlamento.pt/"
